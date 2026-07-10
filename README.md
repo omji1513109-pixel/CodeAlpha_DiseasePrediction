@@ -3,6 +3,15 @@
 An AI-powered disease prediction web application built using **Flask** and **Machine Learning**. The application predicts possible diseases based on user symptoms, calculates BMI, provides personalized health advice, recommends a doctor, and generates a professional PDF health report.
 
 ---
+![Python](https://img.shields.io/badge/Python-3.13-blue)
+
+![Flask](https://img.shields.io/badge/Flask-3.x-black)
+
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-green)
+
+![Render](https://img.shields.io/badge/Deploy-Render-purple)
+
+![License](https://img.shields.io/badge/License-MIT-orange)
 
 ## 🌐 Live Demo
 
