@@ -1,0 +1,1072 @@
+{% extends "base.html" %}
+
+{% block title %}
+HealthSense AI | Smart Disease Prediction
+{% endblock %}
+
+{% block content %}
+
+<!-- ================= Navbar ================= -->
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold fs-3" href="#">
+            <i class="bi bi-heart-pulse-fill text-danger"></i>
+            HealthSense AI
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#prediction">
+                        Prediction
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">
+                        Contact
+                    </a>
+                </li>
+
+                <li class="nav-item ms-lg-3">
+
+                    <a href="#prediction"
+                       class="btn btn-primary rounded-pill px-4">
+
+                        Start Prediction
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+<!-- ================= HERO SECTION ================= -->
+
+<header class="hero">
+
+    <div class="container">
+
+        <div class="row align-items-center min-vh-100">
+
+            <!-- Left Content -->
+
+            <div class="col-lg-6">
+
+                <span class="hero-badge">
+
+                    🚀 AI Powered Healthcare Platform
+
+                </span>
+
+                <h1 class="hero-title mt-4">
+
+                    Smart Disease Prediction
+
+                    <span>Powered by AI</span>
+
+                </h1>
+
+                <p class="hero-text mt-4">
+
+                    Predict possible diseases using Machine Learning in just a few seconds.
+
+                </p>
+
+                <p class="hero-text-hindi">
+
+                    अपने लक्षण दर्ज करें और AI की मदद से संभावित बीमारी का तुरंत अनुमान प्राप्त करें।
+
+                </p>
+
+                <div class="mt-5">
+
+                    <a href="#prediction"
+                       class="btn btn-primary me-3">
+
+                        Predict Now
+
+                    </a>
+
+                    <a href="#about"
+                       class="btn btn-outline-primary">
+
+                        Learn More
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Right Dashboard -->
+
+            <div class="col-lg-6">
+
+                <div class="dashboard-card">
+
+                    <div class="dashboard-header">
+
+                        <h4>
+
+                            🤖 AI Health Dashboard
+
+                        </h4>
+
+                        <span class="status">
+
+                            ● Active
+
+                        </span>
+
+                    </div>
+
+                    <hr>
+
+                    <div class="dashboard-item">
+
+                        <span>Dataset</span>
+
+                        <strong>100,001 Records</strong>
+
+                    </div>
+
+                    <div class="dashboard-item">
+
+                        <span>Model</span>
+
+                        <strong>Logistic Regression</strong>
+
+                    </div>
+
+                    <div class="dashboard-item">
+
+                        <span>Prediction Speed</span>
+
+                        <strong>~0.2 sec</strong>
+
+                    </div>
+
+                    <div class="dashboard-item">
+
+                        <span>System Status</span>
+
+                        <strong class="text-success">
+
+                            Ready
+
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+<!-- ================= TRUST BANNER ================= -->
+
+<section class="trust-banner">
+
+    <div class="container">
+
+        <div class="row text-center g-4">
+
+            <div class="col-6 col-lg-3">
+
+                <div class="trust-card">
+
+                    <div class="trust-icon">📂</div>
+
+                    <h2 class="counter" data-target="100001">0</h2>
+
+                    <p>Medical Records</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-6 col-lg-3">
+
+                <div class="trust-card">
+
+                    <div class="trust-icon">🎯</div>
+
+                    <h2 class="counter" data-target="99">0</h2>
+
+                    <p>Model Accuracy %</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-6 col-lg-3">
+
+                <div class="trust-card">
+
+                    <div class="trust-icon">🩺</div>
+
+                    <h2 class="counter" data-target="10">0</h2>
+
+                    <p>Health Parameters</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-6 col-lg-3">
+
+                <div class="trust-card">
+
+                    <div class="trust-icon">⚡</div>
+
+                    <h2 class="counter" data-target="24">0</h2>
+
+                    <p>AI Ready</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= ABOUT SECTION ================= -->
+
+<section id="about" class="about-section">
+
+    <div class="container">
+
+        <div class="row align-items-center gy-5">
+
+            <!-- Left -->
+
+            <div class="col-lg-6">
+
+                <span class="section-tag">
+                    🚀 About HealthSense AI
+                </span>
+
+                <h2 class="section-title mt-4">
+
+                    Smarter Healthcare
+                    <span>Powered by Artificial Intelligence</span>
+
+                </h2>
+
+                <p class="section-text">
+
+                    HealthSense AI is a modern Machine Learning healthcare
+                    platform that predicts possible diseases using patient
+                    symptoms and health parameters.
+
+                </p>
+
+                <p class="section-text hindi">
+
+                    <strong>हिंदी:</strong>
+                    अपने लक्षण दर्ज करें और कुछ ही सेकंड में संभावित बीमारी का
+                    AI आधारित अनुमान प्राप्त करें। यह केवल शैक्षणिक उद्देश्य
+                    के लिए बनाया गया है और डॉक्टर की सलाह का विकल्प नहीं है।
+
+                </p>
+
+                <div class="row mt-5">
+
+                    <div class="col-6 mb-3">
+                        ✅ Fast Prediction
+                    </div>
+
+                    <div class="col-6 mb-3">
+                        ✅ AI Powered
+                    </div>
+
+                    <div class="col-6 mb-3">
+                        ✅ Secure Data
+                    </div>
+
+                    <div class="col-6 mb-3">
+                        ✅ Easy to Use
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Right -->
+
+            <div class="col-lg-6">
+
+                <div class="about-grid">
+
+                    <div class="feature-box">
+
+                        <div class="feature-icon">🧠</div>
+
+                        <h4>AI Engine</h4>
+
+                        <p>
+                            Logistic Regression model trained on
+                            100,001 medical records.
+                        </p>
+
+                    </div>
+
+                    <div class="feature-box">
+
+                        <div class="feature-icon">⚡</div>
+
+                        <h4>Instant Result</h4>
+
+                        <p>
+                            Get prediction within seconds with
+                            confidence score.
+                        </p>
+
+                    </div>
+
+                    <div class="feature-box">
+
+                        <div class="feature-icon">❤️</div>
+
+                        <h4>Health Advice</h4>
+
+                        <p>
+                            Receive personalized recommendations
+                            based on prediction.
+                        </p>
+
+                    </div>
+
+                    <div class="feature-box">
+
+                        <div class="feature-icon">🛡️</div>
+
+                        <h4>Reliable System</h4>
+
+                        <p>
+                            Built using Flask, Python and
+                            Scikit-learn.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= PREDICTION FORM ================= -->
+
+<section id="prediction" class="prediction-section">
+
+    <div class="container">
+
+        <!-- Section Heading -->
+
+        <div class="text-center mb-5">
+
+            <span class="section-tag">
+                🩺 Disease Prediction
+            </span>
+
+            <h2 class="section-title mt-3">
+
+                Patient Information
+
+                <span> | रोगी की जानकारी</span>
+
+            </h2>
+
+            <p class="section-text">
+
+                Fill in your basic details before selecting symptoms.
+
+                <br>
+
+                <strong>
+                    अपनी बुनियादी जानकारी भरें, फिर अपने लक्षण चुनें।
+                </strong>
+
+            </p>
+
+        </div>
+
+        <!-- Form Card -->
+
+        <div class="prediction-card">
+
+            <div class="alert alert-info border-0 rounded-4 mb-4">
+
+                🔒 <strong>Privacy:</strong> Your information is processed only for this demo and is not permanently stored.
+                <br>
+                🔒 <strong>गोपनीयता:</strong> आपकी जानकारी केवल भविष्यवाणी के लिए उपयोग की जाती है और स्थायी रूप से संग्रहीत नहीं की जाती।
+
+            </div>
+
+            <form id="predictionForm" method="POST" action="/">
+
+                <div class="row g-4">
+
+                    <!-- Full Name -->
+
+                    <div class="col-md-6">
+
+                        <label class="form-label fw-semibold">
+
+                            👤 Full Name | पूरा नाम
+
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control form-control-lg"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your name">
+
+                    </div>
+
+                    <!-- Age -->
+
+                    <div class="col-md-6">
+
+                        <label class="form-label fw-semibold">
+
+                            🎂 Age | उम्र
+
+                        </label>
+
+                        <input
+                            type="number"
+                            class="form-control form-control-lg"
+                            id="age"
+                            name="age"
+                            min="1"
+                            max="120"
+                            placeholder="Enter age">
+
+                    </div>
+
+                    <!-- Gender -->
+
+                    <div class="col-md-6">
+
+                        <label class="form-label fw-semibold">
+
+                            ⚧ Gender | लिंग
+
+                        </label>
+
+                        <select
+                            class="form-select form-select-lg"
+                            id="gender"
+                            name="gender">
+
+                            <option value="">Select Gender</option>
+
+                            <option value="Male">Male | पुरुष</option>
+
+                            <option value="Female">Female | महिला</option>
+
+                            <option value="Other">Other | अन्य</option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Height -->
+
+                    <div class="col-md-6">
+
+                        <label class="form-label fw-semibold">
+
+                            📏 Height (cm) | लंबाई
+
+                        </label>
+
+                        <input
+                            type="number"
+                            class="form-control form-control-lg"
+                            id="height"
+                            name="height"
+                            placeholder="170">
+
+                    </div>
+
+                    <!-- Weight -->
+
+                    <div class="col-md-6">
+
+                        <label class="form-label fw-semibold">
+
+                            ⚖ Weight (kg) | वजन
+
+                        </label>
+
+                        <input
+                            type="number"
+                            class="form-control form-control-lg"
+                            id="weight"
+                            name="weight"
+                            placeholder="65">
+
+                    </div>
+
+                    <!-- BMI -->
+
+                    <div class="col-md-6">
+
+                        <label class="form-label fw-semibold">
+
+                            📊 BMI (Auto Calculated)
+
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control form-control-lg"
+                            id="bmi"
+                            readonly
+                            placeholder="Calculated Automatically">
+
+                    </div>
+
+                </div>
+
+                <!-- ================= Symptoms ================= -->
+
+<hr class="my-5">
+
+<div class="text-center mb-5">
+
+    <span class="section-tag">
+        🤒 Symptoms
+    </span>
+
+    <h2 class="section-title mt-3">
+
+        Select Your Symptoms
+
+        <span>| अपने लक्षण चुनें</span>
+
+    </h2>
+
+    <p class="section-text">
+
+        Click on the cards below to select your symptoms.
+
+        <br>
+
+        <strong>
+            अपने वर्तमान लक्षण चुनें।
+        </strong>
+
+    </p>
+
+</div>
+
+<div class="row g-4">
+
+    <!-- Fever -->
+
+    <div class="col-6 col-md-4 col-lg-3">
+
+        <label class="symptom-card">
+
+            <input type="checkbox" name="fever" hidden>
+
+            <div class="symptom-icon">🌡️</div>
+
+            <h5>Fever</h5>
+
+            <small>बुखार</small>
+
+        </label>
+
+    </div>
+
+    <!-- Cough -->
+
+    <div class="col-6 col-md-4 col-lg-3">
+
+        <label class="symptom-card">
+
+            <input type="checkbox" name="cough" hidden>
+
+            <div class="symptom-icon">🤧</div>
+
+            <h5>Cough</h5>
+
+            <small>खांसी</small>
+
+        </label>
+
+    </div>
+
+    <!-- Sore Throat -->
+
+    <div class="col-6 col-md-4 col-lg-3">
+
+        <label class="symptom-card">
+
+            <input type="checkbox" name="sore_throat" hidden>
+
+            <div class="symptom-icon">🗣️</div>
+
+            <h5>Sore Throat</h5>
+
+            <small>गले में खराश</small>
+
+        </label>
+
+    </div>
+
+    <!-- Headache -->
+
+    <div class="col-6 col-md-4 col-lg-3">
+
+        <label class="symptom-card">
+
+            <input type="checkbox" name="headache" hidden>
+
+            <div class="symptom-icon">🤕</div>
+
+            <h5>Headache</h5>
+
+            <small>सिरदर्द</small>
+
+        </label>
+
+    </div>
+
+    <!-- Body Pain -->
+
+    <div class="col-6 col-md-4 col-lg-3">
+
+        <label class="symptom-card">
+
+            <input type="checkbox" name="body_pain" hidden>
+
+            <div class="symptom-icon">💪</div>
+
+            <h5>Body Pain</h5>
+
+            <small>शरीर दर्द</small>
+
+        </label>
+
+    </div>
+
+    <!-- Fatigue -->
+
+    <div class="col-6 col-md-4 col-lg-3">
+
+        <label class="symptom-card">
+
+            <input type="checkbox" name="fatigue" hidden>
+
+            <div class="symptom-icon">😴</div>
+
+            <h5>Fatigue</h5>
+
+            <small>थकान</small>
+
+        </label>
+
+    </div>
+
+    <!-- Breathing Problem -->
+
+    <div class="col-6 col-md-4 col-lg-3">
+
+        <label class="symptom-card">
+
+            <input type="checkbox" name="breathing_problem" hidden>
+
+            <div class="symptom-icon">😮‍💨</div>
+
+            <h5>Breathing</h5>
+
+            <small>सांस लेने में कठिनाई</small>
+
+        </label>
+
+    </div>
+
+    <!-- Diabetes -->
+
+    <div class="col-6 col-md-4 col-lg-3">
+
+        <label class="symptom-card">
+
+            <input type="checkbox" name="diabetes" hidden>
+
+            <div class="symptom-icon">🩸</div>
+
+            <h5>Diabetes</h5>
+
+            <small>मधुमेह</small>
+
+        </label>
+
+    </div>
+
+    <!-- High BP -->
+
+    <div class="col-6 col-md-4 col-lg-3">
+
+        <label class="symptom-card">
+
+            <input type="checkbox" name="high_bp" hidden>
+
+            <div class="symptom-icon">❤️</div>
+
+            <h5>High BP</h5>
+
+            <small>उच्च रक्तचाप</small>
+
+        </label>
+
+    </div>
+
+</div>
+<!-- ================= Severity Level ================= -->
+
+<div class="mt-5">
+
+    <h4 class="mb-3">
+        🎚️ Severity Level | लक्षणों की गंभीरता
+    </h4>
+
+    <p class="text-muted">
+        Select how severe your symptoms feel.
+        <br>
+        अपने लक्षणों की गंभीरता चुनें।
+    </p>
+
+    <div class="severity-box">
+
+        <div class="d-flex justify-content-between mb-2">
+
+            <span>🙂 Mild</span>
+
+            <span id="severityValue">5</span>
+
+            <span>🤒 Severe</span>
+
+        </div>
+
+        <input
+            type="range"
+            class="form-range"
+            min="1"
+            max="10"
+            value="5"
+            id="severity"
+            name="severity">
+
+    </div>
+
+</div>
+
+<!-- ================= Analyze Button ================= -->
+
+<div class="text-center mt-5">
+
+    <button
+    type="submit"
+    class="btn btn-primary btn-lg px-5"
+    id="analyzeBtn">
+
+    <span id="btnText">
+        🤖 Analyze with AI
+    </span>
+
+    <span
+        id="btnSpinner"
+        class="spinner-border spinner-border-sm ms-2 d-none"
+        role="status"
+        aria-hidden="true">
+    </span>
+
+</button>
+
+    <p class="mt-3 text-muted">
+
+        💡 AI prediction is for educational purposes only and should not replace professional medical advice.
+
+        <br>
+
+        💡 AI द्वारा दिया गया परिणाम केवल शैक्षणिक उद्देश्य के लिए है।
+
+    </p>
+
+</div>
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= RESULT SECTION ================= -->
+{% if prediction %}
+<section id="result" class="result-section py-5">
+
+    <div class="container">
+
+        <div class="result-card">
+
+            <div class="text-center mb-4">
+
+                <h2>✅ Prediction Complete</h2>
+                {% if user_name %}
+
+<h4 class="text-primary mt-3">
+
+    Hello {{ user_name }} 👋
+
+</h4>
+
+{% endif %}
+
+                <p class="text-muted">
+
+                    AI Analysis Result | AI विश्लेषण परिणाम
+
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6">
+
+                    <div class="result-box">
+
+                        <h5>🦠 Predicted Disease</h5>
+
+                        <h3 class="text-primary">
+
+                            {{ prediction }}
+
+                        </h3>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <div class="result-box">
+
+                        <h5>📊 Confidence</h5>
+
+<h3>
+
+    {{ confidence }}%
+
+</h3>
+
+<div class="progress mt-3" style="height:12px;">
+
+    <div
+        class="progress-bar progress-bar-striped progress-bar-animated"
+        role="progressbar"
+        style="width: {{ confidence }}%;"
+        aria-valuenow="{{ confidence }}"
+        aria-valuemin="0"
+        aria-valuemax="100">
+
+    </div>
+
+</div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <div class="result-box">
+
+                        <h5>⚠ Risk Level</h5>
+
+{% if "Low" in risk %}
+
+<span class="badge bg-success risk-badge">
+
+    {{ risk }}
+
+</span>
+
+{% elif "Medium" in risk %}
+
+<span class="badge bg-warning text-dark risk-badge">
+
+    {{ risk }}
+
+</span>
+
+{% elif "High" in risk %}
+
+<span class="badge bg-danger risk-badge">
+
+    {{ risk }}
+
+</span>
+
+{% else %}
+
+<span class="badge bg-secondary risk-badge">
+
+    {{ risk }}
+
+</span>
+
+{% endif %}
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <div class="result-box">
+
+                        <h5>📏 BMI</h5>
+
+                        <h3>
+
+    {{ bmi if bmi else "--" }}
+
+</h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="mt-5">
+
+                <h4>
+
+                    💡 Health Advice
+
+                </h4>
+
+                <div class="alert alert-success mt-3">
+
+                    {{ advice }}
+
+                </div>
+                <div class="doctor-card mt-4 p-4 rounded-4">
+
+    <h4 class="fw-bold mb-3">
+        👨‍⚕️ Recommended Specialist
+    </h4>
+
+    <h5 class="text-primary fw-bold">
+
+        {{ doctor }}
+
+    </h5>
+
+    <p class="text-muted mb-0">
+
+        Based on the AI prediction, consulting this specialist is recommended.
+
+    </p>
+<div class="text-center mt-4">
+
+    <a href="/download-report" class="btn btn-success btn-lg px-5">
+
+        📄 Download Health Report
+
+    </a>
+
+</div>
+</div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endif %}
+{% endblock %}
+{% if prediction %}
+
+<script>
+
+window.onload = function () {
+
+    document.getElementById("result").scrollIntoView({
+
+        behavior: "smooth"
+
+    });
+
+};
+
+</script>
+<!-- ===========================
+Loading Screen
+=========================== -->
+
+<div id="loadingScreen">
+
+    <div class="loader-box">
+
+        <div class="loader"></div>
+
+        <h3>HealthSense AI</h3>
+
+        <p>Analyzing your health data...</p>
+
+    </div>
+
+</div>
+{% endif %}
